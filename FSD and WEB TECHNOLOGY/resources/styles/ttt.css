@@ -1,0 +1,17 @@
+.cell {
+    height: 50px;
+    width: 50px;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3,50px);
+    gap: 10px;
+}
+
+.container {
+    display: flex;
+    background-color: turquoise;
+    height: 100%;
+    justify-content: center;
+}
